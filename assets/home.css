@@ -374,3 +374,31 @@
 .coll.coll-soon .coll-covers img{border-color:rgb(255 255 255 / .5)}
 .coll.coll-soon::before{background:linear-gradient(90deg,#fff,var(--t-highlight))}
 @media (prefers-reduced-motion:reduce){.soon-toast,.soon-frame img{transition:none}}
+
+/* ===== وسائل التواصل: أيقونات دائرية بحلقة متدرجة تدور، وتحتها الاسم ===== */
+.social{margin-top:26px;max-width:540px}
+.soc-cap{display:flex;align-items:center;gap:12px;font-size:13.5px;font-weight:600;color:var(--t-hero-text,rgb(var(--t-bg-rgb) / .8));margin-bottom:12px}
+.soc-cap::before,.soc-cap::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--t-hero-box-bd,rgb(var(--t-bg-rgb) / .25)),transparent)}
+.soc-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.soc{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;color:var(--t-hero-text,rgb(var(--t-bg-rgb) / .85));font-size:13px;font-weight:600;-webkit-tap-highlight-color:transparent}
+.soc-ic{position:relative;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;color:#fff;background:linear-gradient(145deg,var(--t-primary),var(--t-primary-d,var(--t-primary)));box-shadow:0 10px 22px -10px rgb(var(--t-primary-rgb,2 132 199) / .7);transition:transform .35s cubic-bezier(.2,.9,.3,1.4),box-shadow .3s}
+.soc-ic::before{content:"";position:absolute;inset:-5px;border-radius:50%;padding:2px;background:conic-gradient(from var(--soc-a,0deg),var(--t-highlight,var(--t-accent)),transparent 35%,var(--t-accent) 60%,transparent 85%,var(--t-highlight,var(--t-accent)));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.55;transition:opacity .3s}
+.soc-ic svg{width:27px;height:27px;position:relative}
+.soc:hover .soc-ic,.soc:focus-visible .soc-ic{transform:translateY(-5px) scale(1.06);box-shadow:0 16px 28px -12px rgb(var(--t-primary-rgb,2 132 199) / .85)}
+.soc:hover .soc-ic::before,.soc:focus-visible .soc-ic::before{opacity:1;animation:socSpin 2.4s linear infinite}
+.soc:active .soc-ic{transform:scale(.94)}
+@property --soc-a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes socSpin{to{--soc-a:360deg}}
+.soc-l{line-height:1.3;text-align:center;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.soc-ic,.soc-ic::before{transition:none;animation:none!important}}
+@media (max-width:900px){.social{margin-inline:auto}}
+@media (max-width:640px){.social{margin-top:18px}.soc-row{gap:6px}.soc-ic{width:50px;height:50px}.soc-ic svg{width:23px;height:23px}.soc{font-size:12px;gap:7px}}
+/* في التذييل: أيقونات صغيرة بدون أسماء */
+.soc-mini{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.soc-mini .soc-ic{width:42px;height:42px;background:rgba(255,255,255,.1);box-shadow:none;border:1px solid rgba(255,255,255,.18)}
+.soc-mini .soc-ic::before{display:none}
+.soc-mini .soc-ic svg{width:21px;height:21px}
+.soc-mini .soc:hover .soc-ic{background:var(--t-accent);color:var(--t-primary-dd,#0b3b5a);transform:translateY(-3px)}
+
+.foot-soc{margin-top:16px}
+@media (max-width:520px){.soc-mini{justify-content:center}}

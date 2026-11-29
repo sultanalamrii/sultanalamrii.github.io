@@ -26,7 +26,30 @@
       "light": true
     },
     "newDays": 45,
-    "appName": "مكتبة الشيخ سلطان العمري"
+    "appName": "مكتبة الشيخ سلطان العمري",
+    "socialTitle": "تابعوا الشيخ",
+    "social": [
+      {
+        "type": "web",
+        "label": "الموقع الرسمي",
+        "url": "https://s-alamri.com"
+      },
+      {
+        "type": "whatsapp",
+        "label": "قناة الفوائد",
+        "url": "https://whatsapp.com/channel/0029Vb4gOzT3LdQLW0C3jr0V"
+      },
+      {
+        "type": "telegram",
+        "label": "تلقرام",
+        "url": "https://t.me/sultanalamri"
+      },
+      {
+        "type": "youtube",
+        "label": "يوتيوب",
+        "url": "https://www.youtube.com/user/sultan9420"
+      }
+    ]
   },
   "books": [
     {
