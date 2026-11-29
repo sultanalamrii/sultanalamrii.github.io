@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-29T08:51Z",
- "total": 1620,
- "last28": 1366,
+ "updated": "2026-11-29T17:52Z",
+ "total": 1654,
+ "last28": 1400,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 959
+   "count": 988
   },
   {
    "code": "EG",
@@ -16,12 +16,12 @@
   {
    "code": "YE",
    "name": "Yemen",
-   "count": 63
+   "count": 64
   },
   {
    "code": "SO",
    "name": "Somalia",
-   "count": 58
+   "count": 59
   },
   {
    "code": "KW",
@@ -41,7 +41,7 @@
   {
    "code": "US",
    "name": "United States",
-   "count": 26
+   "count": 27
   },
   {
    "code": "DE",
@@ -64,6 +64,11 @@
    "count": 15
   },
   {
+   "code": "SE",
+   "name": "Sweden",
+   "count": 13
+  },
+  {
    "code": "AZ",
    "name": "Azerbaijan",
    "count": 12
@@ -71,11 +76,6 @@
   {
    "code": "ID",
    "name": "Indonesia",
-   "count": 12
-  },
-  {
-   "code": "SE",
-   "name": "Sweden",
    "count": 12
   },
   {
@@ -229,6 +229,11 @@
    "count": 2
   },
   {
+   "code": "BE",
+   "name": "Belgium",
+   "count": 1
+  },
+  {
    "code": "BR",
    "name": "Brazil",
    "count": 1
@@ -246,11 +251,6 @@
   {
    "code": "GN",
    "name": "Guinea",
-   "count": 1
-  },
-  {
-   "code": "IE",
-   "name": "Ireland",
    "count": 1
   }
  ]
