@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-30T08:41Z",
- "total": 1681,
- "last28": 1399,
+ "updated": "2026-11-30T22:36Z",
+ "total": 1714,
+ "last28": 1432,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1010
+   "count": 1030
   },
   {
    "code": "EG",
@@ -16,7 +16,7 @@
   {
    "code": "YE",
    "name": "Yemen",
-   "count": 64
+   "count": 68
   },
   {
    "code": "SO",
@@ -49,14 +49,14 @@
    "count": 22
   },
   {
-   "code": "LB",
-   "name": "Lebanon",
+   "code": "GM",
+   "name": "Gambia",
    "count": 21
   },
   {
-   "code": "GM",
-   "name": "Gambia",
-   "count": 15
+   "code": "LB",
+   "name": "Lebanon",
+   "count": 21
   },
   {
    "code": "ID",
@@ -69,19 +69,24 @@
    "count": 15
   },
   {
+   "code": "AZ",
+   "name": "Azerbaijan",
+   "count": 13
+  },
+  {
    "code": "SE",
    "name": "Sweden",
    "count": 13
   },
   {
-   "code": "AZ",
-   "name": "Azerbaijan",
-   "count": 12
-  },
-  {
    "code": "IQ",
    "name": "Iraq",
    "count": 11
+  },
+  {
+   "code": "AE",
+   "name": "United Arab Emirates",
+   "count": 10
   },
   {
    "code": "FR",
@@ -92,11 +97,6 @@
    "code": "MV",
    "name": "Maldives",
    "count": 10
-  },
-  {
-   "code": "AE",
-   "name": "United Arab Emirates",
-   "count": 9
   },
   {
    "code": "AF",
@@ -114,6 +114,11 @@
    "count": 9
   },
   {
+   "code": "GW",
+   "name": "Guinea-Bissau",
+   "count": 8
+  },
+  {
    "code": "KZ",
    "name": "Kazakhstan",
    "count": 8
@@ -127,11 +132,6 @@
    "code": "SN",
    "name": "Senegal",
    "count": 8
-  },
-  {
-   "code": "GW",
-   "name": "Guinea-Bissau",
-   "count": 7
   },
   {
    "code": "NG",
