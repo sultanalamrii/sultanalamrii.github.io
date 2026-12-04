@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-03T13:27Z",
- "total": 1753,
- "last28": 1230,
+ "updated": "2026-12-04T08:38Z",
+ "total": 1759,
+ "last28": 1117,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1066
+   "count": 1068
   },
   {
    "code": "EG",
@@ -81,7 +81,7 @@
   {
    "code": "IQ",
    "name": "Iraq",
-   "count": 11
+   "count": 12
   },
   {
    "code": "AE",
@@ -161,6 +161,11 @@
   {
    "code": "CI",
    "name": "Ivory Coast",
+   "count": 4
+  },
+  {
+   "code": "IR",
+   "name": "Iran",
    "count": 4
   },
   {
@@ -246,11 +251,6 @@
   {
    "code": "GH",
    "name": "Ghana",
-   "count": 1
-  },
-  {
-   "code": "GN",
-   "name": "Guinea",
    "count": 1
   }
  ]
