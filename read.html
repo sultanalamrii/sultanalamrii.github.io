@@ -828,6 +828,11 @@ $("bmListBtn").onclick = () => {
 };
 
 // ===== مشاركة صفحة محددة =====
+// رابط مختصر لحالة الواتس: الرئيسية/?k=15.7 (كتاب 15 صفحة 7)، وindex.html يحوّله للقارئ مباشرة
+function shortLink(p) {
+  const id = String(book.id || ""); if (!id) return pageLink(p);
+  return new URL("./", location.href).href + "?k=" + id.replace(/^book-/, "") + "." + p;
+}
 function pageLink(p) {
   const u = new URL(location.href); u.search = "";
   u.searchParams.set(book.id ? "id" : "file", book.id || book.file); u.searchParams.set("p", String(p));
@@ -1223,7 +1228,7 @@ if (data.site.allowPageShare !== false) {
   $("wsModal").addEventListener("click", (e) => { if (e.target === $("wsModal")) closeWs(); });
   $("wsGo").onclick = async () => {
     if (!wsBlob) return;
-    const p = wsP, text = "📖 " + book.title + " — صفحة " + ar(p) + "\n" + pageLink(p);
+    const p = wsP, text = "📖 " + shortLink(p); // نص مختصر: العنوان والصفحة ظاهرة في الصورة
     // ننسخ النص أولاً (آيفون أحياناً يتجاهل النص مع الصورة)، بدون انتظار حتى لا تضيع ضغطة المشاركة
     const copied = wsCopy(text); copied.then((ok) => ok && toast("تم نسخ الرابط ✓"));
     const file = new File([wsBlob], (book.id || "page") + "-p" + p + ".jpg", { type: "image/jpeg" });
