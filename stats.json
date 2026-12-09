@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T20:28Z",
- "total": 1827,
- "last28": 1016,
+ "updated": "2026-12-09T05:46Z",
+ "total": 1830,
+ "last28": 967,
  "countries": [
   {
    "code": "SA",
@@ -46,7 +46,7 @@
   {
    "code": "GM",
    "name": "Gambia",
-   "count": 23
+   "count": 26
   },
   {
    "code": "DE",
