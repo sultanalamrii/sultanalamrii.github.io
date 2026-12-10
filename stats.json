@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09T20:59Z",
- "total": 1842,
- "last28": 979,
+ "updated": "2026-12-10T09:38Z",
+ "total": 1853,
+ "last28": 933,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1132
+   "count": 1138
   },
   {
    "code": "EG",
@@ -39,14 +39,14 @@
    "count": 40
   },
   {
+   "code": "GM",
+   "name": "Gambia",
+   "count": 30
+  },
+  {
    "code": "US",
    "name": "United States",
    "count": 28
-  },
-  {
-   "code": "GM",
-   "name": "Gambia",
-   "count": 26
   },
   {
    "code": "DE",
@@ -214,6 +214,11 @@
    "count": 3
   },
   {
+   "code": "GN",
+   "name": "Guinea",
+   "count": 2
+  },
+  {
    "code": "IT",
    "name": "Italy",
    "count": 2
@@ -246,11 +251,6 @@
   {
    "code": "BR",
    "name": "Brazil",
-   "count": 1
-  },
-  {
-   "code": "GB",
-   "name": "United Kingdom",
    "count": 1
   }
  ]
