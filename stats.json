@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T03:28Z",
- "total": 1857,
- "last28": 908,
+ "updated": "2026-12-11T20:53Z",
+ "total": 1869,
+ "last28": 920,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1142
+   "count": 1150
   },
   {
    "code": "EG",
@@ -59,6 +59,11 @@
    "count": 21
   },
   {
+   "code": "IQ",
+   "name": "Iraq",
+   "count": 16
+  },
+  {
    "code": "ID",
    "name": "Indonesia",
    "count": 15
@@ -77,11 +82,6 @@
    "code": "SE",
    "name": "Sweden",
    "count": 13
-  },
-  {
-   "code": "IQ",
-   "name": "Iraq",
-   "count": 12
   },
   {
    "code": "AE",
