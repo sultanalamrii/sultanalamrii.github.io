@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-12T11:07Z",
- "total": 1870,
- "last28": 877,
+ "updated": "2026-12-13T02:54Z",
+ "total": 1882,
+ "last28": 854,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1151
+   "count": 1160
   },
   {
    "code": "EG",
@@ -64,6 +64,11 @@
    "count": 16
   },
   {
+   "code": "AZ",
+   "name": "Azerbaijan",
+   "count": 15
+  },
+  {
    "code": "ID",
    "name": "Indonesia",
    "count": 15
@@ -72,11 +77,6 @@
    "code": "SY",
    "name": "Syria",
    "count": 15
-  },
-  {
-   "code": "AZ",
-   "name": "Azerbaijan",
-   "count": 14
   },
   {
    "code": "SE",
@@ -99,6 +99,11 @@
    "count": 10
   },
   {
+   "code": "PH",
+   "name": "Philippines",
+   "count": 10
+  },
+  {
    "code": "AF",
    "name": "Afghanistan",
    "count": 9
@@ -109,18 +114,13 @@
    "count": 9
   },
   {
-   "code": "PH",
-   "name": "Philippines",
+   "code": "KZ",
+   "name": "Kazakhstan",
    "count": 9
   },
   {
    "code": "GW",
    "name": "Guinea-Bissau",
-   "count": 8
-  },
-  {
-   "code": "KZ",
-   "name": "Kazakhstan",
    "count": 8
   },
   {
