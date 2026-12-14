@@ -848,6 +848,16 @@
       "category": "علمية",
       "date": "2026-11-19",
       "added": "2026-11-20"
+    },
+    {
+      "id": "book-78",
+      "title": "30 مسألة في الوضوء",
+      "file": "books/book-78.pdf",
+      "cover": "covers/book-78.jpg",
+      "pages": 48,
+      "category": "علمية",
+      "date": "2026-12-08",
+      "added": "2026-12-14"
     }
   ]
 }
