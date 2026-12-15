@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-14T07:54Z",
- "total": 1925,
- "last28": 869,
+ "updated": "2026-12-15T05:09Z",
+ "total": 1934,
+ "last28": 831,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1186
+   "count": 1191
   },
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 99
+   "count": 100
   },
   {
    "code": "YE",
@@ -144,6 +144,11 @@
    "count": 7
   },
   {
+   "code": "BD",
+   "name": "Bangladesh",
+   "count": 6
+  },
+  {
    "code": "IN",
    "name": "India",
    "count": 6
@@ -152,11 +157,6 @@
    "code": "PK",
    "name": "Pakistan",
    "count": 6
-  },
-  {
-   "code": "BD",
-   "name": "Bangladesh",
-   "count": 5
   },
   {
    "code": "BH",
@@ -214,6 +214,11 @@
    "count": 3
   },
   {
+   "code": "ZA",
+   "name": "South Africa",
+   "count": 3
+  },
+  {
    "code": "GN",
    "name": "Guinea",
    "count": 2
@@ -247,11 +252,6 @@
    "code": "SD",
    "name": "Sudan",
    "count": 2
-  },
-  {
-   "code": "BR",
-   "name": "Brazil",
-   "count": 1
   }
  ]
 }
