@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T01:12Z",
- "total": 1940,
- "last28": 787,
+ "updated": "2026-12-16T12:26Z",
+ "total": 1943,
+ "last28": 790,
  "countries": [
   {
    "code": "SA",
@@ -61,7 +61,7 @@
   {
    "code": "IQ",
    "name": "Iraq",
-   "count": 16
+   "count": 19
   },
   {
    "code": "AZ",
