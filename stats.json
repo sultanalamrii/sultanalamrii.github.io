@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T00:38Z",
- "total": 1958,
- "last28": 558,
+ "updated": "2026-12-18T13:53Z",
+ "total": 1963,
+ "last28": 563,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1211
+   "count": 1212
   },
   {
    "code": "EG",
@@ -21,7 +21,7 @@
   {
    "code": "SO",
    "name": "Somalia",
-   "count": 61
+   "count": 65
   },
   {
    "code": "KW",
