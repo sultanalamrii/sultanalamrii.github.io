@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T08:55Z",
- "total": 2004,
- "last28": 497,
+ "updated": "2026-12-22T16:46Z",
+ "total": 2005,
+ "last28": 498,
  "countries": [
   {
    "code": "SA",
@@ -219,6 +219,11 @@
    "count": 3
   },
   {
+   "code": "GB",
+   "name": "United Kingdom",
+   "count": 2
+  },
+  {
    "code": "GN",
    "name": "Guinea",
    "count": 2
@@ -246,11 +251,6 @@
   {
    "code": "PS",
    "name": "Palestine",
-   "count": 2
-  },
-  {
-   "code": "SD",
-   "name": "Sudan",
    "count": 2
   }
  ]
