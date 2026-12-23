@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23T17:17Z",
- "total": 2008,
- "last28": 489,
+ "updated": "2026-12-23T22:56Z",
+ "total": 2012,
+ "last28": 493,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1252
+   "count": 1255
   },
   {
    "code": "EG",
@@ -61,7 +61,7 @@
   {
    "code": "IQ",
    "name": "Iraq",
-   "count": 19
+   "count": 20
   },
   {
    "code": "AZ",
