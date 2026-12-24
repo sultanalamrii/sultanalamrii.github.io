@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24T10:32Z",
- "total": 2027,
- "last28": 496,
+ "updated": "2026-12-24T17:45Z",
+ "total": 2030,
+ "last28": 499,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 1266
+   "count": 1268
   },
   {
    "code": "EG",
@@ -199,6 +199,11 @@
    "count": 3
   },
   {
+   "code": "GB",
+   "name": "United Kingdom",
+   "count": 3
+  },
+  {
    "code": "KE",
    "name": "Kenya",
    "count": 3
@@ -217,11 +222,6 @@
    "code": "ZA",
    "name": "South Africa",
    "count": 3
-  },
-  {
-   "code": "GB",
-   "name": "United Kingdom",
-   "count": 2
   },
   {
    "code": "GN",
